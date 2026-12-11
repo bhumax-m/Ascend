@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The lock service only hears from the apps it guards (YouTube, Instagram, Reddit, Threads, X) and,
+     for the optional adult-site blocker, web browsers. Every other app (banking, UPI, messaging) is
+     outside its view. At runtime the list is narrowed further: browsers only while the blocker is on.
+     Screen content (view ids) is read only inside YouTube and Instagram while Shorts/Reels blocking is
+     active, and in a browser's address bar while the adult-site blocker is on. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeViewScrolled"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagReportViewIds"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="false"
+    android:description="@string/yt_guard_description"
+    android:notificationTimeout="200"
+    android:packageNames="com.google.android.youtube,app.revanced.android.youtube,com.vanced.android.youtube,com.instagram.android,com.instagram.lite,com.reddit.frontpage,com.instagram.barcelona,com.twitter.android,com.twitter.android.lite,com.android.chrome,com.chrome.beta,com.chrome.dev,com.brave.browser,com.microsoft.emmx,com.kiwibrowser.browser,com.vivaldi.browser,com.sec.android.app.sbrowser,org.mozilla.firefox,org.mozilla.focus,com.opera.browser,com.opera.mini.native,com.duckduckgo.mobile.android,com.mi.globalbrowser,com.UCMobile.intl" />

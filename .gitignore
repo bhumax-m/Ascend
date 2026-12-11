@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android Studio settings (machine-specific)
+/.idea
+
+# Third-party sound clips kept out of the public repo
+/*.mp3
+/app/src/main/res/raw/sfx_user_*.mp3

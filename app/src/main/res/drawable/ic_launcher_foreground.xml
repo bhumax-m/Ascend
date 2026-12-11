@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ascend emblem: a glowing System hexagon with twin rising chevrons. Kept inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- hexagon glow -->
+    <path
+        android:pathData="M54,27L77.4,40.5L77.4,67.5L54,81L30.6,67.5L30.6,40.5Z"
+        android:strokeWidth="7"
+        android:strokeColor="#333FA9FF"
+        android:strokeLineJoin="round" />
+    <!-- hexagon frame -->
+    <path
+        android:pathData="M54,27L77.4,40.5L77.4,67.5L54,81L30.6,67.5L30.6,40.5Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#FF52D6FF"
+        android:strokeLineJoin="round" />
+    <!-- inner ring of the frame -->
+    <path
+        android:pathData="M54,32.5L72.6,43.25L72.6,64.75L54,75.5L35.4,64.75L35.4,43.25Z"
+        android:strokeWidth="0.8"
+        android:strokeColor="#803FA9FF"
+        android:strokeLineJoin="round" />
+    <!-- lower chevron glow + body -->
+    <path
+        android:pathData="M41,64L54,51L67,64"
+        android:strokeWidth="9"
+        android:strokeColor="#40A77BFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M41,64L54,51L67,64"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFA77BFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- upper chevron glow + body -->
+    <path
+        android:pathData="M41,52L54,39L67,52"
+        android:strokeWidth="9"
+        android:strokeColor="#4052D6FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M41,52L54,39L67,52"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFCFE8FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- core spark -->
+    <path
+        android:pathData="M54,67.5L56.5,70L54,72.5L51.5,70Z"
+        android:fillColor="#FFCFE8FF" />
+</vector>

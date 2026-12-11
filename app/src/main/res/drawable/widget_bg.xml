@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- System-window look for home-screen widgets: dark glass with a glowing edge. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="#F005070F"
+        android:startColor="#F00B1730" />
+    <stroke
+        android:width="1dp"
+        android:color="#AA3FA9FF" />
+    <corners android:radius="16dp" />
+</shape>

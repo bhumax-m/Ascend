@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="14dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="monospace" android:text="@string/widget_today_title" android:textColor="#FF52D6FF" android:textSize="13sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="36dp" android:gravity="center_vertical" android:text="○  Push-ups" android:textColor="#FFCFE8FF" android:textSize="14sp" />
+    <TextView android:layout_width="match_parent" android:layout_height="36dp" android:gravity="center_vertical" android:text="○  Read 20 pages" android:textColor="#FFCFE8FF" android:textSize="14sp" />
+    <TextView android:layout_width="match_parent" android:layout_height="36dp" android:gravity="center_vertical" android:text="●  Morning walk" android:textColor="#FF52F0B4" android:textSize="14sp" />
+</LinearLayout>

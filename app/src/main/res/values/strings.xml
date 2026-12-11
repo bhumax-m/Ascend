@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Ascend</string>
+    <string name="yt_guard_label">Ascend App Lock</string>
+    <string name="yt_guard_description">Lets Ascend see when YouTube, Instagram, Reddit, Threads or X comes to the front, so it can count down the time you bought in the Shop and close the app when that time is spent. While Shorts/Reels blocking is on (during focus sessions, or always if you choose), it also checks inside YouTube and Instagram whether the Shorts or Reels player is open, and presses Back to leave it. If you turn on the adult-site blocker, it also reads the address bar of your web browser to close adult sites. It only watches those apps: banking, UPI and every other app are outside its view. Nothing on your screen is saved or sent anywhere.</string>
+    <string name="widget_status_label">Ascend · Hunter Status</string>
+    <string name="widget_status_desc">Your level, rank, EXP, gold and streak.</string>
+    <string name="widget_today_label">Ascend · Today</string>
+    <string name="widget_today_desc">Tap the circles to finish today\'s dungeons and habits without opening the app.</string>
+    <string name="widget_today_title">TODAY</string>
+    <string name="widget_today_empty">Nothing left. Rest, hunter.</string>
+    <string name="widget_focus">Start focus</string>
+    <string name="widget_note">Write a quick note</string>
+    <string name="widget_add">Add a task</string>
+    <string name="widget_next_label">Ascend · Up Next</string>
+    <string name="widget_next_desc">Your next class or event, with a live countdown.</string>
+</resources>
